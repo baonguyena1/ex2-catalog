@@ -1,0 +1,10 @@
+{
+  "launcherUpdate": {
+    "versionCode": 1,
+    "versionName": "0.1.0",
+    "changelog": "Initial EX2 Launcher build",
+    "apkUrl": "https://github.com/baonguyena1/ex2-catalog/releases/download/v0.1.0/app-debug.apk",
+    "sha256": "1d9ecc23352c1510d6a1604138311dde76c4a0f7e88e6ad8ce64912abe0c04eb"
+  },
+  "apps": []
+}
